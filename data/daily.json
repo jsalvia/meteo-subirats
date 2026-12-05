@@ -3,7 +3,7 @@
   "dia": "2026-12-05",
   "id": "santpau",
   "nom": "Sant Pau d'Ordal",
-  "tmin": 8.3,
+  "tmin": 8.1,
   "tmax": 8.6,
   "pluja": 0.0
  },
@@ -11,7 +11,7 @@
   "dia": "2026-12-05",
   "id": "n340",
   "nom": "N-340 PK 1224",
-  "tmin": 7.4,
+  "tmin": 6.4,
   "tmax": 7.7,
   "pluja": null
  },
@@ -19,7 +19,7 @@
   "dia": "2026-12-05",
   "id": "lavern",
   "nom": "Lavern",
-  "tmin": 8.0,
+  "tmin": 7.9,
   "tmax": 8.8,
   "pluja": 0.0
  },
