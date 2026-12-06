@@ -1,5 +1,29 @@
 [
  {
+  "dia": "2026-12-06",
+  "id": "santpau",
+  "nom": "Sant Pau d'Ordal",
+  "tmin": 6.9,
+  "tmax": 6.9,
+  "pluja": 0.0
+ },
+ {
+  "dia": "2026-12-06",
+  "id": "n340",
+  "nom": "N-340 PK 1224",
+  "tmin": 8.9,
+  "tmax": 8.9,
+  "pluja": null
+ },
+ {
+  "dia": "2026-12-06",
+  "id": "lavern",
+  "nom": "Lavern",
+  "tmin": 7.2,
+  "tmax": 7.2,
+  "pluja": null
+ },
+ {
   "dia": "2026-12-05",
   "id": "santpau",
   "nom": "Sant Pau d'Ordal",
