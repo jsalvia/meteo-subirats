@@ -4,7 +4,7 @@
   "id": "santpau",
   "nom": "Sant Pau d'Ordal",
   "tmin": 6.9,
-  "tmax": 7.2,
+  "tmax": 11.7,
   "pluja": 0.0
  },
  {
@@ -12,7 +12,7 @@
   "id": "n340",
   "nom": "N-340 PK 1224",
   "tmin": 8.9,
-  "tmax": 8.9,
+  "tmax": 10.3,
   "pluja": null
  },
  {
@@ -20,7 +20,7 @@
   "id": "lavern",
   "nom": "Lavern",
   "tmin": 7.2,
-  "tmax": 7.2,
+  "tmax": 12.1,
   "pluja": 0.0
  },
  {
