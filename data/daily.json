@@ -4,7 +4,7 @@
   "id": "santpau",
   "nom": "Sant Pau d'Ordal",
   "tmin": 3.6,
-  "tmax": 3.6,
+  "tmax": 6.9,
   "pluja": 0.0
  },
  {
@@ -20,7 +20,7 @@
   "id": "lavern",
   "nom": "Lavern",
   "tmin": 3.5,
-  "tmax": 3.5,
+  "tmax": 6.6,
   "pluja": 0.0
  },
  {
@@ -28,7 +28,7 @@
   "id": "cantallops",
   "nom": "Cantallops",
   "tmin": 3.6,
-  "tmax": 3.6,
+  "tmax": 6.9,
   "pluja": 0.0
  },
  {
