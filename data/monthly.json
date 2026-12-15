@@ -4,9 +4,9 @@
   "id": "santpau",
   "nom": "Sant Pau d'Ordal",
   "pluja": 0.2,
-  "tmax": 13.4,
+  "tmax": 13.9,
   "tmin": 3.3,
-  "dies": 14
+  "dies": 15
  },
  {
   "mes": "2026-12",
@@ -24,7 +24,7 @@
   "pluja": 0.8,
   "tmax": 13.4,
   "tmin": 3.5,
-  "dies": 14
+  "dies": 15
  },
  {
   "mes": "2026-12",
@@ -33,7 +33,7 @@
   "pluja": 0.0,
   "tmax": 14.4,
   "tmin": 3.4,
-  "dies": 14
+  "dies": 15
  },
  {
   "mes": "2026-11",
