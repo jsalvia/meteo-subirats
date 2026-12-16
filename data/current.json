@@ -1,15 +1,15 @@
 {
- "actualitzat": "2026-12-16T07:15:43+02:00",
- "epoch": 1797398143,
+ "actualitzat": "2026-12-16T18:15:54+02:00",
+ "epoch": 1797437754,
  "estacions": [
   {
-   "temp": 3.6,
-   "hum": 91.0,
-   "vent": 0.0,
-   "pluja_avui": 0.0,
-   "ratxa": 0.0,
-   "pressio": 1027.4,
-   "pluja_temporada": 696.4,
+   "temp": 13.4,
+   "hum": 82.0,
+   "vent": 8.0,
+   "pluja_avui": 0.2,
+   "ratxa": 23.0,
+   "pressio": 1024.1,
+   "pluja_temporada": 696.6,
    "id": "santpau",
    "nom": "Sant Pau d'Ordal",
    "xarxes": [
@@ -18,12 +18,12 @@
    ]
   },
   {
-   "temp": 4.1,
-   "hum": 90.0,
-   "vent": 3.0,
+   "temp": 13.3,
+   "hum": 84.0,
+   "vent": 5.0,
    "pluja_avui": 0.0,
    "ratxa": 2.2,
-   "pressio": 1026.3,
+   "pressio": 1023.2,
    "pluja": 0.0,
    "id": "lavern",
    "nom": "Lavern",
@@ -33,10 +33,10 @@
    ]
   },
   {
-   "temp": 4.9,
-   "hum": 96.0,
-   "vent": 0.0,
-   "pluja_avui": 0.0,
+   "temp": 13.1,
+   "hum": 87.0,
+   "vent": 2.0,
+   "pluja_avui": 0.2,
    "id": "cantallops",
    "nom": "Cantallops",
    "xarxes": [
@@ -44,12 +44,12 @@
    ]
   },
   {
-   "temp": 4.9,
-   "hum": 96.0,
+   "temp": 11.6,
+   "hum": 90.0,
    "vent": 0.0,
-   "ratxa": 0.9,
-   "pressio": 1028.7,
-   "pluja": 0.2,
+   "ratxa": 2.2,
+   "pressio": 1025.8,
+   "pluja": 0.4,
    "id": "n340",
    "nom": "N-340 PK 1224",
    "xarxes": [

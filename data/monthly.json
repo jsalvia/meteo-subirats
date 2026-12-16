@@ -3,7 +3,7 @@
   "mes": "2026-12",
   "id": "santpau",
   "nom": "Sant Pau d'Ordal",
-  "pluja": 0.2,
+  "pluja": 0.4,
   "tmax": 13.9,
   "tmin": 3.3,
   "dies": 16
@@ -13,7 +13,7 @@
   "id": "n340",
   "nom": "N-340 PK 1224",
   "pluja": null,
-  "tmax": 11.4,
+  "tmax": 11.6,
   "tmin": 3.6,
   "dies": 15
  },
@@ -30,7 +30,7 @@
   "mes": "2026-12",
   "id": "cantallops",
   "nom": "Cantallops",
-  "pluja": 0.0,
+  "pluja": 0.2,
   "tmax": 14.4,
   "tmin": 3.4,
   "dies": 16

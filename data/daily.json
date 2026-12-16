@@ -4,15 +4,15 @@
   "id": "santpau",
   "nom": "Sant Pau d'Ordal",
   "tmin": 3.6,
-  "tmax": 3.6,
-  "pluja": 0.0
+  "tmax": 13.4,
+  "pluja": 0.2
  },
  {
   "dia": "2026-12-16",
   "id": "n340",
   "nom": "N-340 PK 1224",
   "tmin": 4.9,
-  "tmax": 4.9,
+  "tmax": 11.6,
   "pluja": null
  },
  {
@@ -20,7 +20,7 @@
   "id": "lavern",
   "nom": "Lavern",
   "tmin": 4.1,
-  "tmax": 4.1,
+  "tmax": 13.3,
   "pluja": 0.0
  },
  {
@@ -28,8 +28,8 @@
   "id": "cantallops",
   "nom": "Cantallops",
   "tmin": 4.9,
-  "tmax": 4.9,
-  "pluja": 0.0
+  "tmax": 13.1,
+  "pluja": 0.2
  },
  {
   "dia": "2026-12-15",
