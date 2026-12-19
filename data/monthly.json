@@ -6,7 +6,7 @@
   "pluja": 38.0,
   "tmax": 13.9,
   "tmin": 3.3,
-  "dies": 18
+  "dies": 19
  },
  {
   "mes": "2026-12",
@@ -15,16 +15,16 @@
   "pluja": null,
   "tmax": 11.6,
   "tmin": 3.6,
-  "dies": 17
+  "dies": 18
  },
  {
   "mes": "2026-12",
   "id": "lavern",
   "nom": "Lavern",
-  "pluja": 33.2,
+  "pluja": 33.4,
   "tmax": 13.4,
   "tmin": 3.5,
-  "dies": 18
+  "dies": 19
  },
  {
   "mes": "2026-12",
@@ -33,7 +33,7 @@
   "pluja": 32.6,
   "tmax": 14.4,
   "tmin": 3.4,
-  "dies": 18
+  "dies": 19
  },
  {
   "mes": "2026-11",
