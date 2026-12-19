@@ -3,10 +3,10 @@
   "mes": "2026-12",
   "id": "santpau",
   "nom": "Sant Pau d'Ordal",
-  "pluja": 40.0,
+  "pluja": 42.0,
   "tmax": 16.9,
   "tmin": 3.3,
-  "dies": 19
+  "dies": 20
  },
  {
   "mes": "2026-12",
@@ -15,16 +15,16 @@
   "pluja": null,
   "tmax": 15.1,
   "tmin": 3.6,
-  "dies": 18
+  "dies": 19
  },
  {
   "mes": "2026-12",
   "id": "lavern",
   "nom": "Lavern",
-  "pluja": 34.8,
+  "pluja": 36.4,
   "tmax": 16.6,
   "tmin": 3.5,
-  "dies": 19
+  "dies": 20
  },
  {
   "mes": "2026-12",
@@ -33,7 +33,7 @@
   "pluja": 35.0,
   "tmax": 17.1,
   "tmin": 3.4,
-  "dies": 19
+  "dies": 20
  },
  {
   "mes": "2026-11",
