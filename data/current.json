@@ -1,15 +1,15 @@
 {
- "actualitzat": "2026-12-19T19:20:12+02:00",
- "epoch": 1797700812,
+ "actualitzat": "2026-12-19T22:27:55+02:00",
+ "epoch": 1797712075,
  "estacions": [
   {
-   "temp": 14.3,
-   "hum": 86.0,
-   "vent": 19.0,
-   "pluja_avui": 0.0,
+   "temp": 10.9,
+   "hum": 78.0,
+   "vent": 2.0,
+   "pluja_avui": 2.0,
    "ratxa": 60.0,
    "pressio": 999.2,
-   "pluja_temporada": 735.6,
+   "pluja_temporada": 736.2,
    "id": "santpau",
    "nom": "Sant Pau d'Ordal",
    "xarxes": [
@@ -18,13 +18,13 @@
    ]
   },
   {
-   "temp": 13.7,
-   "hum": 82.0,
-   "vent": 14.0,
-   "pluja_avui": 0.0,
-   "ratxa": 8.9,
-   "pressio": 997.9,
-   "pluja": 0.8,
+   "temp": 11.0,
+   "hum": 78.0,
+   "vent": 6.0,
+   "pluja_avui": 1.6,
+   "ratxa": 3.1,
+   "pressio": 997.8,
+   "pluja": 1.6,
    "id": "lavern",
    "nom": "Lavern",
    "xarxes": [
@@ -33,10 +33,10 @@
    ]
   },
   {
-   "temp": 14.1,
-   "hum": 90.0,
-   "vent": 13.0,
-   "pluja_avui": 0.0,
+   "temp": 11.3,
+   "hum": 79.0,
+   "vent": 0.0,
+   "pluja_avui": 2.4,
    "id": "cantallops",
    "nom": "Cantallops",
    "xarxes": [

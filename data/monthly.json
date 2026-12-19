@@ -3,7 +3,7 @@
   "mes": "2026-12",
   "id": "santpau",
   "nom": "Sant Pau d'Ordal",
-  "pluja": 38.0,
+  "pluja": 40.0,
   "tmax": 16.9,
   "tmin": 3.3,
   "dies": 19
@@ -21,7 +21,7 @@
   "mes": "2026-12",
   "id": "lavern",
   "nom": "Lavern",
-  "pluja": 33.2,
+  "pluja": 34.8,
   "tmax": 16.6,
   "tmin": 3.5,
   "dies": 19
@@ -30,7 +30,7 @@
   "mes": "2026-12",
   "id": "cantallops",
   "nom": "Cantallops",
-  "pluja": 32.6,
+  "pluja": 35.0,
   "tmax": 17.1,
   "tmin": 3.4,
   "dies": 19
