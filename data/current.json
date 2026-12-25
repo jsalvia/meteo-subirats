@@ -1,14 +1,14 @@
 {
- "actualitzat": "2026-12-25T02:52:16+02:00",
- "epoch": 1798159936,
+ "actualitzat": "2026-12-25T09:33:51+02:00",
+ "epoch": 1798184031,
  "estacions": [
   {
-   "temp": 11.7,
-   "hum": 71.0,
-   "vent": 13.0,
+   "temp": 11.6,
+   "hum": 66.0,
+   "vent": 15.0,
    "pluja_avui": 0.0,
-   "ratxa": 32.0,
-   "pressio": 1027.1,
+   "ratxa": 37.0,
+   "pressio": 1025.2,
    "pluja_temporada": 736.2,
    "id": "santpau",
    "nom": "Sant Pau d'Ordal",
@@ -18,12 +18,12 @@
    ]
   },
   {
-   "temp": 11.2,
-   "hum": 72.0,
-   "vent": 8.0,
+   "temp": 10.7,
+   "hum": 69.0,
+   "vent": 6.0,
    "pluja_avui": 0.0,
-   "ratxa": 4.5,
-   "pressio": 1026.3,
+   "ratxa": 5.4,
+   "pressio": 1024.5,
    "pluja": 0.0,
    "id": "lavern",
    "nom": "Lavern",
@@ -33,8 +33,8 @@
    ]
   },
   {
-   "temp": 11.2,
-   "hum": 74.0,
+   "temp": 11.6,
+   "hum": 67.0,
    "vent": 0.0,
    "pluja_avui": 0.0,
    "id": "cantallops",
