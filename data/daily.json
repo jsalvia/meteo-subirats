@@ -1,5 +1,29 @@
 [
  {
+  "dia": "2026-12-27",
+  "id": "santpau",
+  "nom": "Sant Pau d'Ordal",
+  "tmin": 7.3,
+  "tmax": 7.3,
+  "pluja": 0.0
+ },
+ {
+  "dia": "2026-12-27",
+  "id": "lavern",
+  "nom": "Lavern",
+  "tmin": 8.7,
+  "tmax": 8.7,
+  "pluja": 0.0
+ },
+ {
+  "dia": "2026-12-27",
+  "id": "cantallops",
+  "nom": "Cantallops",
+  "tmin": 6.2,
+  "tmax": 6.2,
+  "pluja": 0.0
+ },
+ {
   "dia": "2026-12-26",
   "id": "santpau",
   "nom": "Sant Pau d'Ordal",
