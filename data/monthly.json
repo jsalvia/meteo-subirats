@@ -4,7 +4,7 @@
   "id": "santpau",
   "nom": "Sant Pau d'Ordal",
   "pluja": 40.0,
-  "tmax": 17.3,
+  "tmax": 19.0,
   "tmin": 3.3,
   "dies": 26
  },
@@ -13,7 +13,7 @@
   "id": "n340",
   "nom": "N-340 PK 1224",
   "pluja": null,
-  "tmax": 15.9,
+  "tmax": 16.9,
   "tmin": 3.6,
   "dies": 25
  },
@@ -22,7 +22,7 @@
   "id": "lavern",
   "nom": "Lavern",
   "pluja": 34.8,
-  "tmax": 17.0,
+  "tmax": 19.4,
   "tmin": 3.5,
   "dies": 26
  },
@@ -31,7 +31,7 @@
   "id": "cantallops",
   "nom": "Cantallops",
   "pluja": 35.0,
-  "tmax": 17.7,
+  "tmax": 19.1,
   "tmin": 3.4,
   "dies": 26
  },
