@@ -1,14 +1,14 @@
 {
- "actualitzat": "2026-12-29T02:55:31+02:00",
- "epoch": 1798505731,
+ "actualitzat": "2026-12-29T10:03:29+02:00",
+ "epoch": 1798531409,
  "estacions": [
   {
-   "temp": 11.1,
-   "hum": 76.0,
-   "vent": 10.0,
+   "temp": 8.4,
+   "hum": 82.0,
+   "vent": 8.0,
    "pluja_avui": 0.0,
-   "ratxa": 23.0,
-   "pressio": 1022.8,
+   "ratxa": 29.0,
+   "pressio": 1023.9,
    "pluja_temporada": 736.2,
    "id": "santpau",
    "nom": "Sant Pau d'Ordal",
@@ -18,25 +18,42 @@
    ]
   },
   {
-   "temp": 10.5,
-   "hum": 79.0,
+   "temp": 7.7,
+   "hum": 84.0,
    "vent": 5.0,
    "pluja_avui": 0.0,
+   "ratxa": 2.2,
+   "pressio": 1023.1,
+   "pluja": 0.0,
    "id": "lavern",
    "nom": "Lavern",
    "xarxes": [
-    "Meteoclimatic"
+    "Meteoclimatic",
+    "Weathercloud"
    ]
   },
   {
-   "temp": 10.6,
-   "hum": 81.0,
+   "temp": 7.7,
+   "hum": 86.0,
    "vent": 0.0,
    "pluja_avui": 0.0,
    "id": "cantallops",
    "nom": "Cantallops",
    "xarxes": [
     "Meteoclimatic"
+   ]
+  },
+  {
+   "temp": 7.3,
+   "hum": 88.0,
+   "vent": 0.9,
+   "ratxa": 4.0,
+   "pressio": 1025.8,
+   "pluja": 0.0,
+   "id": "n340",
+   "nom": "N-340 PK 1224",
+   "xarxes": [
+    "Weathercloud"
    ]
   }
  ]
